@@ -1,5 +1,25 @@
 # PIXIE PIVOT CHANGELOG
 
+## 1.3.4
+11/Dec/2026
+
+### Fixed
+- Hotkeys from other add-ons in the 3D View could go missing after restarting Blender (a side effect of trying to restore the add-on's own keymap). If affected, restore the 3D View keymap in Preferences > Keymap.
+
+### Changed
+- Pixie Pivot no longer re-adds its hotkey automatically if it was deleted. The add-on preferences now explain how to restore it manually.
+- The add-on keymap in the preferences now has a restore button. Deleting the keymap is still disabled.
+  
+## 1.3.3
+16/Nov/2026
+
+### Added
+- Support for targeting collection instances. Each instance is handled separately, so highlighting, bounding boxes and centers follow that instance's placement, including in Local View.
+
+### Fixed
+- Error when drawing element centers located behind the viewpoint.
+- Objects temporarily hidden while looking for a visible target could stay hidden if an error interrupted the search.
+
 1.3.2
 06/Aug/2026
 
